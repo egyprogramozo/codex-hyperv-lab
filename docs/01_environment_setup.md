@@ -23,9 +23,9 @@ A teszteléshez külön Windows 11 virtuális gép készült Hyper-V-ben.
 ```text
 Virtuális gép neve: XGYAK-Codex-AI
 Operációs rendszer: Windows 11
-Memória: 16 GB
-Virtuális processzorok száma: 12
-Virtuális merevlemez mérete: 80 GB
+Memória: 8 GB
+Virtuális processzorok száma: 4
+Virtuális merevlemez mérete: 150 GB
 Virtuális TPM: engedélyezve
 Biztonságos rendszerindítás: engedélyezve
 ```
