@@ -1,3 +1,5 @@
+[![English](https://raw.githubusercontent.com/gergelyhajdu/gergelyhajdu/main/assets/en.png)](README-en.md) [English](README-en.md) | [![Hungarian](https://raw.githubusercontent.com/gergelyhajdu/gergelyhajdu/main/assets/hu.png)](README.md) [Hungarian](README.md)
+
 # Codex Hyper-V Lab
 
 ![Codex Hyper-V Lab](images/00_project_hero/codex_hyperv_lab_hero.png)
@@ -34,10 +36,6 @@ A részletes dokumentáció magyar nyelvű, de a fájl- és mappanevek angolul s
 | [`docs/02_command_log.md`](docs/02_command_log.md)                         | A ténylegesen használt PowerShell- és Codex-parancsok időrendi naplója               |
 | [`docs/03_first_controlled_test.md`](docs/03_first_controlled_test.md)     | Az első kontrollált fájllétrehozási teszt dokumentációja                             |
 | [`docs/04_findings_and_next_steps.md`](docs/04_findings_and_next_steps.md) | Tapasztalatok, korlátok és következő lépések                                         |
-
-Angol rövid összefoglaló:
-
-- [`README-en.md`](README-en.md)
 
 ## Mappaszerkezet
 

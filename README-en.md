@@ -1,3 +1,8 @@
+[![English](https://raw.githubusercontent.com/gergelyhajdu/gergelyhajdu/main/assets/en.png)](README-en.md) [English](README-en.md) | [![Hungarian](https://raw.githubusercontent.com/gergelyhajdu/gergelyhajdu/main/assets/hu.png)](README.md) [Hungarian](README.md)
+
+> This document provides a concise English overview of the project.
+> The Hungarian README is the primary and more detailed documentation.
+
 # Codex Hyper-V Lab
 
 ![Codex Hyper-V Lab](images/00_project_hero/codex_hyperv_lab_hero.png)
